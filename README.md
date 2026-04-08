@@ -6,9 +6,11 @@ CLASSWING is a project by WautCoin.
 
 This repository contains the source code and resources for CLASSWING.
 
+> **Note:** More details about the project's purpose and features will be added here.
+
 ## Getting Started
 
-Clone the repository and follow the setup instructions below to get started.
+Clone the repository to get started:
 
 ```bash
 git clone https://github.com/WautCoin/CLASSWING.git
@@ -17,7 +19,7 @@ cd CLASSWING
 
 ## Usage
 
-Refer to the project documentation for usage instructions and examples.
+> **Note:** Usage examples and instructions will be added here as the project develops.
 
 ## Contributing
 
