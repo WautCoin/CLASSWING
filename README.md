@@ -1,2 +1,1 @@
 # CLASSWING
-CC
